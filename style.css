@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(255, 255, 255);
+}
+nav{
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    height: 56px;
+    padding: 24px;
+    align-items: center;
+}
+nav img{
+    height: 24px;
+    width: 24px;
+}
+.left{
+    display: flex;
+    gap: 24px;
+}
+.left img:last-child{
+    width: 90px;
+}
+.center{
+    display: flex;
+    border: 1px solid #ccc;
+}
+.center .lupa{
+    background-color: #f8f8f8;
+    height: 40px;
+    width: 57px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-left: 1px solid #ccc;
+}
+.center input{
+    width: 340px;
+    border-radius: 0;
+    border: none;
+}
+.right{
+    display: flex;
+    gap: 24px;
+}
+.right img:last-child{
+    border-radius: 20px;
+}
+.sidebar{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+}
+.sidebar .menuitem{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.menuitem p{
+    font-weight: 400;
+    font-size: 14px;
+}
+.menuitem img{
+    width: 24px;
+    height: 24px;
+}
+main{
+    background-color: #f9f9f9;
+    display: flex;
+
+}
+.gridvideo{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 16px;
+    margin: 24px;   
+}
+.videocontainer{
+    padding: 16px;
+}
+.videocontainer>img{
+    width: 20rem;
+    height: 10rem;
+    margin-bottom: 16px;
+}
+.infos{
+    display: flex;
+    gap: 16px;
+    width: 20rem;
+}
+.infos img{
+    border-radius: 90px;
+    width: 62px;
+    height: 62px;
+}
+.infotext{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 15rem;
+}
+.infos h3{
+    font-size: 1rem;
+    font-style:bold;
+    font-weight: 600;
+}
+.infos p{
+    color: rgb(108, 106, 106);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
